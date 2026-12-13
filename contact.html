@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact U-Chuks Investment LTD for business inquiries.">
+  <meta property="og:title" content="Contact U-Chuks Investment LTD">
+  <meta property="og:description" content="Contact U-Chuks Investment LTD for business inquiries.">
+  <title>Contact Us | U-Chuks Investment LTD</title>
+  <script>
+    (function (doc, win) {
+      var skipPreloader = false;
+      var entries = win.performance.getEntriesByType ? win.performance.getEntriesByType("navigation") : [];
+      try {
+        var key = "uchuks-preloader-navigation";
+        var next = JSON.parse(win.sessionStorage.getItem(key) || "null");
+        skipPreloader = !!(next && next.path === win.location.pathname && Date.now() - next.time < 3000);
+        win.sessionStorage.removeItem(key);
+      } catch (error) {}
+      if (entries[0] && entries[0].type === "back_forward") skipPreloader = true;
+      if (!skipPreloader) doc.documentElement.classList.add("preloader-active");
+    })(document, window);
+  </script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/preloader.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script src="js/preloader.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+  <div class="site-preloader" aria-hidden="true">
+    <div class="site-preloader__content">
+      <div class="site-preloader__circle" aria-hidden="true">
+        <span class="site-preloader__ring site-preloader__ring--outer"></span>
+        <span class="site-preloader__ring site-preloader__ring--accent"></span>
+        <img class="site-preloader__logo" src="assets/icons/welcome-logo-mark.svg" alt="">
+      </div>
+      <p class="site-preloader__name">U-CHUKS INVESTMENT LTD</p>
+      <p class="site-preloader__tagline">Your Trusted Pharmacy Partner.</p>
+      <p class="site-preloader__message">Loading your experience</p>
+    </div>
+  </div>
+  <div id="site-header"></div>
+  <main>
+    <section class="page-banner page-width page-banner--contact">
+      <div><span class="eyebrow eyebrow--green">We’re here to help</span><h1>Contact Us</h1><p>Reach out to discuss a business inquiry.</p></div>
+    </section>
+    <nav class="breadcrumbs page-width" aria-label="Breadcrumb"><a href="home.html">Home</a><span>›</span><span aria-current="page">Contact</span></nav>
+    <section class="contact-layout page-width">
+      <div class="contact-info">
+        <span class="eyebrow">Contact information</span><h2>Let’s talk</h2>
+        <p>Contact details below are editable placeholders. Replace them with verified company information before publishing.</p>
+        <div class="contact-detail"><span class="contact-detail__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg></span><div><strong>Our Phone</strong><span>08036743162</span></div></div>
+        <div class="contact-detail"><span class="contact-detail__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><strong>Our Email</strong><span>puzochukwu78@gmail.com</span></div></div>
+        <div class="contact-detail"><span class="contact-detail__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>Our Address</strong><span>BridgeHead Market Onitsha</span></div></div>
+        <div class="chat-directly"><span class="chat-directly__icon" aria-hidden="true"><img src="assets/icons/whatsapp.svg" alt=""></span><div><strong>Chat Directly</strong><p>WhatsApp inquiries are available once the business number is configured.</p></div><a class="button button--green button--small" href="chat.html" data-whatsapp-link>Chat Now</a></div>
+      </div>
+      <div class="contact-form-card">
+        <h2>Send Us a Message</h2>
+        <p class="form-notice">Send Your Desired Message</p>
+        <form id="contact-form" novalidate>
+          <label for="contact-name">Your Name</label><input id="contact-name" name="name" autocomplete="name" required>
+          <label for="contact-email">Your Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required>
+          <label for="contact-message">Your Message</label><textarea id="contact-message" name="message" rows="5" required></textarea>
+          <button class="button button--navy button--full" type="submit">Validate Message</button>
+          <p class="form-result" id="form-result" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section class="location-section page-width">
+      <div><span class="eyebrow">Location preview</span><h2>Find Us</h2><p>Map preview only. The company’s business address is confirmed; please contact the team before visiting.</p></div>
+      <div class="map-placeholder"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><iframe title="Map preview of Bridgehead Market in Onitsha; the company address is unconfirmed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.995495970925!2d6.76793217474983!3d6.13130619385557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1043933fff31c4f1%3A0xce2ab5d20759ab4f!2sBridgehead%20Market%2C%20Bridgehead%2C%20Onitsha%2C%20Anambra!5e0!3m2!1sen!2sng!4v1793769632479!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

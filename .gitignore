@@ -1,0 +1,12 @@
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/
+.cache/
+reference/
+.env
+.env.*
+*.log
+*.tmp

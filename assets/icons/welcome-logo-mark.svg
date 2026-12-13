@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="U-Chuks pharmacy mark">
+  <path fill="#082d63" d="M25 4h14v18h18v14H39v18H25V36H7V22h18z"/>
+  <path fill="#08b65a" d="M19 10h13v17h18v13H32v17H19V40H2V27h17z"/>
+  <path fill="#fff" d="M25 28h15a7 7 0 0 1 0 14H25a7 7 0 0 1 0-14Z"/>
+  <path fill="#08b65a" d="m31 29 8 12"/>
+  <path fill="#082d63" d="m28 30 3-2 9 12-3 2z"/>
+</svg>

@@ -1,0 +1,192 @@
+.button,
+.product-card,
+.text-link,
+.category-button,
+.header-whatsapp {
+  transition:
+    color 0.18s ease,
+    background-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.motion-enabled [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 0.58s ease,
+    transform 0.58s cubic-bezier(0.2, 0.7, 0.25, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.motion-enabled [data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.motion-enabled [data-entrance] {
+  animation: welcome-entrance 0.72s cubic-bezier(0.2, 0.7, 0.25, 1) both;
+  animation-delay: var(--entrance-delay, 0ms);
+}
+.motion-enabled [data-entrance="fade"] {
+  animation-name: welcome-fade;
+}
+.motion-enabled [data-entrance="image"] {
+  animation-name: welcome-image-entrance;
+}
+
+@keyframes welcome-entrance {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes welcome-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes welcome-image-entrance {
+  from {
+    opacity: 0.72;
+    transform: translate3d(14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.welcome-service {
+  border-radius: 10px;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+.welcome-service > svg {
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+.welcome-enter {
+  box-shadow: 0 8px 20px rgba(8, 182, 90, 0.18);
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+.welcome-enter svg {
+  transition: transform 0.2s ease;
+}
+.welcome-scroll svg {
+  animation: scroll-prompt 1.8s ease-in-out infinite;
+}
+.welcome-photo img {
+  transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.25, 1);
+}
+.welcome-hero::before {
+  animation: cross-drift 14s ease-in-out infinite alternate;
+}
+.welcome-services::before,
+.welcome-bottom::before {
+  transition:
+    border-radius 0.5s ease,
+    transform 0.5s ease;
+}
+
+@keyframes scroll-prompt {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+@keyframes cross-drift {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0);
+  }
+  to {
+    transform: translate3d(8px, 6px, 0) rotate(3deg);
+  }
+}
+
+.home-hero__media img,
+.product-card__image img {
+  transition:
+    opacity 0.2s ease,
+    transform 0.45s cubic-bezier(0.2, 0.7, 0.25, 1);
+}
+.header-whatsapp,
+.welcome-header__contact,
+.welcome-enter,
+.button {
+  transition-timing-function: cubic-bezier(0.2, 0.7, 0.25, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .welcome-enter:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(8, 182, 90, 0.25);
+  }
+  .welcome-enter:hover svg {
+    transform: translateX(4px);
+  }
+  .welcome-header__contact:hover {
+    box-shadow: 0 7px 18px rgba(8, 45, 99, 0.1);
+  }
+  .welcome-service:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.055);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+  .welcome-service:hover > svg {
+    transform: scale(1.04);
+  }
+  .welcome-photo:hover img,
+  .home-hero__media:hover img {
+    transform: scale(1.025);
+  }
+  .product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(9, 43, 99, 0.12);
+  }
+  .product-card:hover .product-card__image img {
+    transform: scale(1.045);
+  }
+  .header-whatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(8, 182, 90, 0.28);
+  }
+}
+
+@media (hover: none) {
+  .welcome-enter:active,
+  .button:active {
+    transform: scale(0.985);
+  }
+  .welcome-photo img,
+  .home-hero__media img,
+  .product-card__image img {
+    transition-duration: 0.25s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact U-Chuks Investment LTD on WhatsApp for general business inquiries.">
+  <meta property="og:title" content="Chat with U-Chuks Investment LTD">
+  <meta property="og:description" content="Contact U-Chuks Investment LTD for general business inquiries.">
+  <title>Chat with Us | U-Chuks Investment LTD</title>
+  <script>
+    (function (doc, win) {
+      var skipPreloader = false;
+      var entries = win.performance.getEntriesByType ? win.performance.getEntriesByType("navigation") : [];
+      try {
+        var key = "uchuks-preloader-navigation";
+        var next = JSON.parse(win.sessionStorage.getItem(key) || "null");
+        skipPreloader = !!(next && next.path === win.location.pathname && Date.now() - next.time < 3000);
+        win.sessionStorage.removeItem(key);
+      } catch (error) {}
+      if (entries[0] && entries[0].type === "back_forward") skipPreloader = true;
+      if (!skipPreloader) doc.documentElement.classList.add("preloader-active");
+    })(document, window);
+  </script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/preloader.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script src="js/preloader.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+  <div class="site-preloader" aria-hidden="true">
+    <div class="site-preloader__content">
+      <div class="site-preloader__circle" aria-hidden="true">
+        <span class="site-preloader__ring site-preloader__ring--outer"></span>
+        <span class="site-preloader__ring site-preloader__ring--accent"></span>
+        <img class="site-preloader__logo" src="assets/icons/welcome-logo-mark.svg" alt="">
+      </div>
+      <p class="site-preloader__name">U-CHUKS INVESTMENT LTD</p>
+      <p class="site-preloader__tagline">Your Trusted Pharmacy Partner.</p>
+      <p class="site-preloader__message">Loading your experience</p>
+    </div>
+  </div>
+  <div id="site-header"></div>
+  <main class="chat-page page-width">
+    <div class="chat-card">
+      <div class="whatsapp-symbol" aria-hidden="true"><img src="assets/icons/whatsapp.svg" alt=""></div>
+      <span class="eyebrow">U-Chuks Investment LTD</span>
+      <h1>Chat with Us on WhatsApp</h1>
+      <p>Get in touch with our team for general business and product catalogue inquiries.</p>
+      <a class="button button--green button--chat" href="#" data-whatsapp-link>Start Chat <span aria-hidden="true">↗</span></a>
+      <p class="whatsapp-status" data-whatsapp-status role="status">Set the business WhatsApp number in <code>js/products.js</code> to enable chat.</p>
+      <div class="chat-divider"><span>or</span></div>
+      <a class="button button--light-outline" href="products.html">← &nbsp; Back to Products</a>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

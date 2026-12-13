@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse pharmaceutical catalogue entries from U-Chuks Investment LTD. Confirm product details and availability with the business.">
+  <meta property="og:title" content="Products | U-Chuks Investment LTD">
+  <meta property="og:description" content="Browse U-Chuks Investment LTD pharmaceutical catalogue entries and enquire about products.">
+  <title>Products | U-Chuks Investment LTD</title>
+  <script>
+    (function (doc, win) {
+      var skipPreloader = false;
+      var entries = win.performance.getEntriesByType ? win.performance.getEntriesByType("navigation") : [];
+      try {
+        var key = "uchuks-preloader-navigation";
+        var next = JSON.parse(win.sessionStorage.getItem(key) || "null");
+        skipPreloader = !!(next && next.path === win.location.pathname && Date.now() - next.time < 3000);
+        win.sessionStorage.removeItem(key);
+      } catch (error) {}
+      if (entries[0] && entries[0].type === "back_forward") skipPreloader = true;
+      if (!skipPreloader) doc.documentElement.classList.add("preloader-active");
+    })(document, window);
+  </script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/preloader.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script src="js/preloader.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+  <div class="site-preloader" aria-hidden="true">
+    <div class="site-preloader__content">
+      <div class="site-preloader__circle" aria-hidden="true">
+        <span class="site-preloader__ring site-preloader__ring--outer"></span>
+        <span class="site-preloader__ring site-preloader__ring--accent"></span>
+        <img class="site-preloader__logo" src="assets/icons/welcome-logo-mark.svg" alt="">
+      </div>
+      <p class="site-preloader__name">U-CHUKS INVESTMENT LTD</p>
+      <p class="site-preloader__tagline">Your Trusted Pharmacy Partner.</p>
+      <p class="site-preloader__message">Loading your experience</p>
+    </div>
+  </div>
+  <div id="site-header"></div>
+  <main>
+    <section class="page-banner page-width page-banner--products">
+      <div><span class="eyebrow eyebrow--green">Catalogue</span><h1>Our Products</h1><p>Browse our catalogue entries by category.</p></div>
+    </section>
+    <nav class="breadcrumbs page-width" aria-label="Breadcrumb"><a href="home.html">Home</a><span>›</span><span aria-current="page">Products</span></nav>
+    <section class="catalogue page-width">
+      <aside class="category-sidebar" aria-label="Product categories">
+        <h2>Categories</h2>
+        <button class="category-button is-active" type="button" data-category="all" aria-pressed="true">All products</button>
+        <div id="category-list"></div>
+      </aside>
+      <div class="catalogue__main">
+        <nav class="az-navigation" id="az-navigation" aria-label="Jump to products by letter"></nav>
+        <div class="catalogue-tools" aria-label="Catalogue tools">
+          <button class="catalogue-tool is-active" id="show-all-products" type="button" aria-pressed="true">All products</button>
+          <button class="catalogue-tool" id="show-favourites" type="button" aria-pressed="false">Favourites <span id="favourite-count">0</span></button>
+          <button class="catalogue-tool" id="open-enquiry" type="button">Enquiry list <span id="enquiry-count">0</span></button>
+        </div>
+        <form class="catalogue-search" id="catalogue-search" role="search">
+          <label class="sr-only" for="product-search">Search products</label>
+          <input id="product-search" name="search" type="search" placeholder="Search products..." autocomplete="off">
+          <button type="submit" aria-label="Search products"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+          <button class="catalogue-search__camera" id="product-image-upload-trigger" type="button" aria-label="Choose or take a medicine photo" title="Choose or take a medicine photo">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+          </button>
+          <button class="catalogue-search__clear" id="product-search-clear" type="button" aria-label="Clear search" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+          <input class="sr-only" id="product-image-upload" type="file" accept="image/*" capture="environment" tabindex="-1">
+        </form>
+        <p class="demo-note">Catalogue entries are listed for reference. Product details and availability are confirmed on inquiry.</p>
+        <p class="search-results-note" id="search-results-note" role="status" hidden></p>
+        <h2 class="search-results-heading" id="search-results-heading" hidden></h2>
+        <section class="search-image-preview" id="search-image-preview" aria-live="polite" hidden>
+          <img class="search-image-preview__image" id="search-image-preview-image" alt="Preview of the selected medicine photo">
+          <div class="search-image-preview__content">
+            <strong>Image identification is not available yet.</strong>
+            <p>We cannot identify this image automatically. Open WhatsApp and attach the photo to your message for manual verification.</p>
+            <div class="search-image-preview__actions">
+              <a class="button button--green button--small" id="search-image-whatsapp" href="chat.html" target="_blank" rel="noopener noreferrer">Send photo to WhatsApp</a>
+              <button class="button button--outline button--small" id="search-image-remove" type="button">Remove photo</button>
+            </div>
+            <span class="search-image-preview__status" id="search-image-status" role="status"></span>
+          </div>
+        </section>
+        <div class="product-grid product-grid--catalogue" id="product-list" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" role="status" hidden>
+          <p>No matching products found. Please check the spelling or contact our team for assistance.</p>
+          <a class="button button--green button--small" id="no-results-whatsapp" href="chat.html" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
