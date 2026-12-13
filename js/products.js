@@ -414,7 +414,7 @@ window.PRODUCTS = [
     id: "Emcap-Children-pain-relief",
     name: "Emcap Children",
     category: "Pain Relief",
-    image: "assets/images/products/Emcap-Children.jpg",
+    image: "assets/images/products/Emcap-children.jpg",
     description: "Demonstration catalogue entry. Product identity and all details are unverified.",
     packInformation: "Pack information to be confirmed."
   },
