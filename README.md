@@ -30,15 +30,13 @@ Recently viewed products are tracked on product-detail pages using localStorage.
 
 ## GitHub Pages
 
-Because this is a static website, GitHub Pages can serve it directly without a build step:
+The live website is published at [https://victoruzorchukwu17-dot.github.io/uchuks-investment-website/](https://victoruzorchukwu17-dot.github.io/uchuks-investment-website/) from the `main` branch root of [the public GitHub repository](https://github.com/victoruzorchukwu17-dot/uchuks-investment-website). GitHub Pages serves this static website directly without a build step. `sitemap.xml` and `robots.txt` use the published URL.
 
-1. Create a GitHub repository and upload or push this project folder.
-2. Open **Settings > Pages** in the repository.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the branch containing `index.html` (usually `main`) and the repository root folder.
-5. Save the settings and open the published URL shown by GitHub Pages.
+To update the site, commit and push changes to `main`. GitHub Pages republishes the repository root automatically.
 
 For local development, open `index.html` directly or run a static server in the project folder. The VS Code Live Server extension is recommended. Keep the existing relative asset paths intact when moving or renaming files. GitHub Pages repository-subdirectory paths are supported.
+
+To connect a custom domain later, add it in **Settings > Pages > Custom domain** in the repository, then configure the DNS records required by GitHub for that domain. Do not add a `CNAME` file or change DNS until you have a domain you own and have verified the settings GitHub provides.
 
 ## Before publishing
 
